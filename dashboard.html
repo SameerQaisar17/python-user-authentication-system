@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Welcome, {{ name }}!</h1>
+
+    <p>You have successfully logged in.</p>
+
+    <div class="dashboard-box">
+        <h2>Your Dashboard</h2>
+        <p>Your account is active.</p>
+        <p>You can now access your private dashboard.</p>
+    </div>
+
+    <form method="POST" action="{{ url_for('logout') }}">
+        <button type="submit">Logout</button>
+    </form>
+
+</div>
+
+</body>
+</html>
